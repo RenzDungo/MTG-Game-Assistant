@@ -1,0 +1,1 @@
+Full Stack Code for a Magic the Gathering Tabletop Assistant that tracks Life, Cards, and Statistics for the match.
